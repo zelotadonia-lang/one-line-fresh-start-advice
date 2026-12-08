@@ -1,4 +1,4 @@
-"""One line of advice for a fresh start.
+"""One line of advice for someone starting over.
 
 Writes the tournament-winning line to /output/entry.txt for the
 make.fun bounty "One Line, Anyone: Advice for a Fresh Start".
